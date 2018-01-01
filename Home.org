@@ -1,0 +1,10 @@
+LeafOS is an Operating system, that will be released to the public soon.
+
+* goals
+The goal of LeafOS is to be a small,flexible, and reliable operating system.
+
+* Why?
+In 2018, its not to hard to find people saying apple sucks, then turning around and saying Microsoft sucks. Both of these OS's have no care about what people want, our goal is to fix that.
+
+* When?
+It's too early to tell.
